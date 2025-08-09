@@ -7,3 +7,6 @@ appVersion: "1.0.0"
 maintainers:
   - name: Asato Corporation
     email: support@asato.ai
+labels:
+  common: agent-test30|0.0.1
+  app: agent-test30|0.0.1
